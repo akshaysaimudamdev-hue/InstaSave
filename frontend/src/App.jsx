@@ -44,7 +44,7 @@ const [previewLoading, setPreviewLoading] = useState(false);
   }
 
   try {
-    const response = await fetch("http://127.0.0.1:8000/api/download", {
+    const response = await fetch("/api/download", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -84,7 +84,7 @@ const handleDownload = async () => {
     if (format === "mp4" && videoBlob) {
       blob = videoBlob;
     } else {
-      const response = await fetch("http://127.0.0.1:8000/api/download", {
+      const response = await fetch("/api/download", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
